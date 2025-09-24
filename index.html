@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stand Your Ground</title>
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1a1200, #332211);
+  color: #fff;
+  text-align: center;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px 20px;
+}
+/* Animated gradient title */
+h1 {
+  display:inline-block;
+  background: linear-gradient(90deg, #FFD700, #FFA500);
+  color: #121212;
+  padding: 12px 30px;
+  border-radius: 12px;
+  font-size:1.5rem;
+  font-weight:bold;
+  box-shadow:0 4px 15px rgba(0,0,0,0.4);
+  margin-bottom: 25px;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+@keyframes glow {
+  0% {text-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500;}
+  50% {text-shadow: 0 0 15px #FFD700, 0 0 25px #FFA500;}
+  100% {text-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500;}
+}
+.poster {
+  width:100%;
+  max-width:420px;
+  border-radius:12px;
+  margin:0 auto 25px;
+  display:block;
+  box-shadow: 0 15px 40px rgba(255, 215, 0, 0.5);
+}
+.description {
+  font-size:16px;
+  line-height:1.6;
+  margin-bottom: 25px;
+}
+.cta-wrapper {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+.cta-btn {
+  padding:14px 35px;
+  font-size:16px;
+  font-weight:bold;
+  color:#121212;
+  background:linear-gradient(90deg,#FFD700,#FFA500);
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  transition: all 0.3s ease;
+  animation: pulse 2s infinite;
+}
+.cta-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #FFD700, 0 0 40px #FFA500;
+}
+@keyframes pulse {
+  0% {box-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500;}
+  50% {box-shadow: 0 0 20px #FFD700, 0 0 40px #FFA500;}
+  100% {box-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500;}
+}
+.timer {
+  font-size:16px;
+  font-weight:bold;
+  color:#FF4500;
+  animation: shake 1s infinite;
+}
+@keyframes shake {
+  0% {transform: translateX(0);}
+  25% {transform: translateX(-2px);}
+  50% {transform: translateX(2px);}
+  75% {transform: translateX(-2px);}
+  100% {transform: translateX(0);}
+}
+.reviews { margin-top:25px; text-align:center; }
+.review {
+  background: rgba(255,215,0,0.1);
+  padding:14px 18px;
+  border-radius:10px;
+  margin:10px 0;
+  font-size:14px;
+  position:relative;
+}
+.review .stars {
+  color: gold;
+  margin-bottom:5px;
+}
+.tips {
+  margin-top:20px;
+  font-size:14px;
+  color:#FFD700;
+  line-height:1.5;
+}
+.custom-comments {
+  background: rgba(255,215,0,0.05);
+  padding:20px;
+  border-radius:12px;
+  margin-top:30px;
+  text-align:left;
+}
+.custom-comments h2 { color:#FFD700; margin-bottom:15px; }
+.custom-comments .comment {
+  background: rgba(255,215,0,0.1);
+  padding:12px 15px;
+  border-radius:10px;
+  margin-bottom:12px;
+  font-size:14px;
+}
+.custom-comments input[type="text"] {
+  width:80%;
+  padding:8px;
+  border-radius:8px;
+  margin-top:10px;
+  border:1px solid #ccc;
+}
+.custom-comments button {
+  padding:8px 12px;
+  border-radius:8px;
+  background:#FFD700;
+  color:#121212;
+  border:none;
+  cursor:pointer;
+}
+.show-btn {
+  background:#0ea5a4;
+  color:#fff;
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  margin-bottom:10px;
+}
+@media(max-width:480px){
+  h1{font-size:1.2rem;padding:8px 20px;}
+  .cta-btn{padding:12px 25px;font-size:14px;}
+  .poster{max-width:300px;}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Stand Your Ground</h1>
+  <img src="https://canvas-lb.tubitv.com/opts/itad-B6NDifzJA==/edc58fbf-d0f6-4cc7-8244-9ffaae608ffb/CIACEPACOgUxLjEuOA==" class="poster">
+  <p class="description">Experience the thrilling journey of courage and justice in <strong>Stand Your Ground</strong>. Click the button below to unlock the movie!</p>
+
+  <div class="cta-wrapper">
+    <button class="cta-btn" onclick="alert('Redirect to offer')">Watch Now</button>
+    <div class="timer" id="countdown">15:00:00</div>
+  </div>
+
+  <div class="reviews">
+    <div class="review"><div class="stars">⭐️⭐️⭐️⭐️⭐️</div>Amazing movie! Loved it!</div>
+    <div class="review"><div class="stars">⭐️⭐️⭐️⭐️⭐️</div>Very easy to watch and enjoy.</div>
+    <div class="review"><div class="stars">⭐️⭐️⭐️⭐️⭐️</div>Highly recommended! Worked perfectly.</div>
+    <div class="review"><div class="stars">⭐️⭐️⭐️⭐️⭐️</div>Fun and simple, happy I participated!</div>
+  </div>
+
+  <div class="tips">
+    ✔ Click the button to unlock the movie.<br>
+    ✔ Don’t miss this free offer – limited time only!<br>
+    ✔ Works smoothly on any device.
+  </div>
+
+  <button class="show-btn" onclick="toggleComments()">Show Comments</button>
+  <div class="custom-comments" id="commentsSection" style="display:none;">
+    <h2>User Comments</h2>
+    <div class="comment"><div class="stars">⭐️⭐️⭐️⭐️⭐️</div>Amazing movie experience!</div>
+    <input type="text" id="commentInput" placeholder="Enter your comment">
+    <button onclick="addComment()">Submit</button>
+  </div>
+</div>
+
+<script>
+function toggleComments(){
+  const section = document.getElementById('commentsSection');
+  section.style.display = (section.style.display==='none')?'block':'none';
+}
+function addComment(){
+  const input = document.getElementById('commentInput');
+  const text = input.value.trim();
+  if(!text) return;
+  const commentsList = document.getElementById('commentsSection');
+  const newDiv = document.createElement('div');
+  newDiv.className='comment';
+  newDiv.innerHTML='<div class="stars">⭐️⭐️⭐️⭐️⭐️</div>'+text;
+  commentsList.insertBefore(newDiv,input.nextSibling);
+  input.value='';
+}
+
+// Countdown 15 hours
+let time=15*60*60;
+const countdownEl=document.getElementById('countdown');
+setInterval(()=>{
+  const hrs=Math.floor(time/3600);
+  const mins=Math.floor((time%3600)/60);
+  const secs=time%60;
+  countdownEl.textContent=`${hrs.toString().padStart(2,'0')}:${mins.toString().padStart(2,'0')}:${secs.toString().padStart(2,'0')}`;
+  if(time>0)time--;
+},1000);
+</script>
+</body>
+</html>
